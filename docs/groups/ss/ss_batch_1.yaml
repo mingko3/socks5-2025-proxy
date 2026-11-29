@@ -1,20 +1,4 @@
 proxies:
-- name: SS_15.204.247.206_4444
-  type: ss
-  server: 15.204.247.206
-  port: 4444
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-  udp: true
-  delay: 6.4
-- name: SS_37.19.198.244_443
-  type: ss
-  server: 37.19.198.244
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-  delay: 11.1
 - name: SS_37.19.198.243_443
   type: ss
   server: 37.19.198.243
@@ -22,7 +6,7 @@ proxies:
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-  delay: 11.4
+  delay: 7.4
 - name: SS_37.19.198.236_443
   type: ss
   server: 37.19.198.236
@@ -30,7 +14,7 @@ proxies:
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-  delay: 11.7
+  delay: 7.4
 - name: SS_37.19.198.160_443
   type: ss
   server: 37.19.198.160
@@ -38,7 +22,7 @@ proxies:
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-  delay: 11.8
+  delay: 8.0
 - name: SS_198.98.53.130_443
   type: ss
   server: 198.98.53.130
@@ -46,7 +30,15 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: eDfN7SODQceIOmIAbtJJtK
   udp: true
-  delay: 12.2
+  delay: 8.5
+- name: SS_37.19.198.244_443
+  type: ss
+  server: 37.19.198.244
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+  delay: 8.8
 - name: SS_156.146.38.168_443
   type: ss
   server: 156.146.38.168
@@ -54,7 +46,7 @@ proxies:
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-  delay: 34.7
+  delay: 36.3
 - name: SS_156.146.38.170_443
   type: ss
   server: 156.146.38.170
@@ -62,15 +54,7 @@ proxies:
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-  delay: 37.7
-- name: SS_173.244.56.6_443
-  type: ss
-  server: 173.244.56.6
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-  delay: 53.4
+  delay: 37.9
 - name: SS_173.244.56.9_443
   type: ss
   server: 173.244.56.9
@@ -78,7 +62,15 @@ proxies:
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-  delay: 53.4
+  delay: 54.2
+- name: SS_173.244.56.6_443
+  type: ss
+  server: 173.244.56.6
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+  delay: 54.6
 - name: SS_216.105.168.18_443
   type: ss
   server: 216.105.168.18
@@ -86,23 +78,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: hCCWOcIsK5wrFz4OX70rWf
   udp: true
-  delay: 57.9
-- name: SS_23.150.152.38_19999
-  type: ss
-  server: 23.150.152.38
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  delay: 59.2
-- name: SS_137.184.89.151_19999
-  type: ss
-  server: 137.184.89.151
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  delay: 59.7
+  delay: 59.0
 - name: SS_169.197.142.68_19999
   type: ss
   server: 169.197.142.68
@@ -110,7 +86,15 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  delay: 63.0
+  delay: 63.6
+- name: SS_137.184.89.151_19999
+  type: ss
+  server: 137.184.89.151
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  delay: 65.0
 - name: SS_149.22.95.183_443
   type: ss
   server: 149.22.95.183
@@ -118,15 +102,47 @@ proxies:
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-  delay: 72.7
-- name: SS_5.188.181.201_9037
+  delay: 67.6
+- name: SS_5.188.181.201_9011
   type: ss
   server: 5.188.181.201
-  port: 9037
+  port: 9011
   cipher: aes-256-cfb
-  password: TN2YqghxeFDKZfLU
+  password: M3t2ZEQcMGRWBjRa
   udp: true
-  delay: 74.1
+  delay: 79.1
+- name: SS_5.188.181.201_9040
+  type: ss
+  server: 5.188.181.201
+  port: 9040
+  cipher: aes-256-cfb
+  password: p9z5BVADH2YFs3MN
+  udp: true
+  delay: 79.2
+- name: SS_5.188.181.201_9005
+  type: ss
+  server: 5.188.181.201
+  port: 9005
+  cipher: aes-256-cfb
+  password: ZET59LF6DvCC8KVt
+  udp: true
+  delay: 79.5
+- name: SS_5.188.181.201_9025
+  type: ss
+  server: 5.188.181.201
+  port: 9025
+  cipher: aes-256-cfb
+  password: XPtzA9sCug3SPR4c
+  udp: true
+  delay: 79.6
+- name: SS_5.188.181.201_9003
+  type: ss
+  server: 5.188.181.201
+  port: 9003
+  cipher: aes-256-cfb
+  password: JdmRK9gMEqFgs8nP
+  udp: true
+  delay: 79.8
 - name: SS_5.188.181.201_9027
   type: ss
   server: 5.188.181.201
@@ -134,28 +150,12 @@ proxies:
   cipher: aes-256-cfb
   password: EXN3S3eQpjE7EJu8
   udp: true
-  delay: 74.2
-- name: SS_5.188.181.201_9001
+  delay: 79.9
+- name: SS_5.188.181.201_9029
   type: ss
   server: 5.188.181.201
-  port: 9001
+  port: 9029
   cipher: aes-256-cfb
-  password: UkXRsXvR6buDMG2Y
+  password: dU3DSNS8wYPXzEKw
   udp: true
-  delay: 74.2
-- name: SS_5.188.181.201_9041
-  type: ss
-  server: 5.188.181.201
-  port: 9041
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-  udp: true
-  delay: 74.3
-- name: SS_5.188.181.201_9019
-  type: ss
-  server: 5.188.181.201
-  port: 9019
-  cipher: aes-256-cfb
-  password: GA9KzeEgvfxNrgmM
-  udp: true
-  delay: 74.3
+  delay: 79.9
