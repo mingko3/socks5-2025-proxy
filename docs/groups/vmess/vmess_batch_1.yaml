@@ -1,89 +1,19 @@
 proxies:
-- name: 🇺🇸US_142
+- name: 🏁 ZZ_187
   type: vmess
-  server: 67.220.95.3
+  server: 169.197.142.22
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   tls: false
-  network: tcp
+  network: raw
   ws-opts:
     path: /
     headers:
       Host: ''
-  delay: 2.6
-- name: 🇺🇸US_140
-  type: vmess
-  server: 67.220.85.46
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  delay: 9.8
-- name: 🇺🇸[openproxylist.com] vmess-US
-  type: vmess
-  server: 142.202.48.87
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-  delay: 16.3
-- name: 🏁ZZ_156
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  delay: 23.4
-- name: 🇺🇸US_143
-  type: vmess
-  server: 38.110.1.246
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  delay: 27.7
-- name: 🇺🇸[openproxylist.com] vmess-US
-  type: vmess
-  server: 23.150.152.65
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-  delay: 59.7
-- name: 🇺🇸 US_129
+  delay: 18.1
+- name: 🇺🇸 US_152
   type: vmess
   server: 84.17.41.2
   port: 18000
@@ -96,10 +26,10 @@ proxies:
     path: /
     headers:
       Host: ''
-  delay: 65.7
-- name: 🇸🇪[openproxylist.com] vmess-SE
+  delay: 40.9
+- name: 🇺🇸[openproxylist.com] vmess-US
   type: vmess
-  server: 138.199.55.230
+  server: 172.111.36.137
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -110,24 +40,24 @@ proxies:
     path: ''
     headers:
       Host: ''
-  delay: 107.4
-- name: 🇭🇰[openproxylist.com] vmess-HK
+  delay: 45.7
+- name: 🇺🇸[openproxylist.com] vmess-US
   type: vmess
-  server: 47.86.90.31
-  port: 443
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  server: 162.251.61.46
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   tls: true
-  network: ws
+  network: tcp
   ws-opts:
-    path: /ws-vmess
+    path: ''
     headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-  delay: 199.6
-- name: 🇮🇱IL_51
+      Host: ''
+  delay: 48.4
+- name: 🇺🇸US_167
   type: vmess
-  server: 149.88.23.207
+  server: 38.110.1.246
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -138,8 +68,64 @@ proxies:
     path: /
     headers:
       Host: ''
-  delay: 218.3
-- name: 🇮🇱IL_50
+  delay: 50.1
+- name: 🇺🇸US_165
+  type: vmess
+  server: 67.220.95.3
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 52.0
+- name: 🏁ZZ_188
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 60.3
+- name: 🇺🇸US_166
+  type: vmess
+  server: 67.220.85.46
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 60.7
+- name: 🇭🇰[openproxylist.com] vmess-HK
+  type: vmess
+  server: 47.244.120.197
+  port: 44867
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws-opts:
+    path: /arki
+    headers:
+      Host: 47.244.120.197
+  delay: 157.5
+- name: 🇮🇱IL_61
   type: vmess
   server: 149.88.23.202
   port: 18000
@@ -152,12 +138,12 @@ proxies:
     path: /
     headers:
       Host: ''
-  delay: 219.4
-- name: 🇺🇸US_141
+  delay: 176.0
+- name: 🇮🇱IL_62
   type: vmess
-  server: 47.250.135.244
-  port: 10000
-  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   tls: false
@@ -166,4 +152,18 @@ proxies:
     path: /
     headers:
       Host: ''
-  delay: 224.2
+  delay: 182.5
+- name: 🇮🇱 IL_60
+  type: vmess
+  server: ww11.levikogjgfdd.ir
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 194.5

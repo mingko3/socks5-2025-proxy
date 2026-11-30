@@ -1,22 +1,31 @@
 proxies:
-- name: VLESS_104.18.109.147_2052
+- name: VLESS_104.26.13.31_8080
   type: vless
-  server: 104.18.109.147
-  port: 2052
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
   tls: true
   flow: ''
   udp: true
-  delay: 2.4
-- name: VLESS_104.16.244.34_2053
+  delay: 9.0
+- name: VLESS_104.16.148.244_443
   type: vless
-  server: 104.16.244.34
-  port: 2053
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
+  server: 104.16.148.244
+  port: 443
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
   tls: true
   flow: ''
   udp: true
-  delay: 2.4
+  delay: 9.2
+- name: VLESS_172.64.154.211_443
+  type: vless
+  server: 172.64.154.211
+  port: 443
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  tls: true
+  flow: ''
+  udp: true
+  delay: 9.4
 - name: VLESS_172.64.154.113_8443
   type: vless
   server: 172.64.154.113
@@ -25,16 +34,25 @@ proxies:
   tls: true
   flow: ''
   udp: true
-  delay: 3.5
-- name: VLESS_195.211.98.43_443
+  delay: 9.7
+- name: VLESS_138.124.70.41_14430
   type: vless
-  server: 195.211.98.43
-  port: 443
-  uuid: 1b4b11d5-4c2d-4533-9a55-636757cdee94
+  server: 138.124.70.41
+  port: 14430
+  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
   tls: true
   flow: ''
   udp: true
-  delay: 17.6
+  delay: 124.5
+- name: VLESS_163.172.213.174_80
+  type: vless
+  server: 163.172.213.174
+  port: 80
+  uuid: e73df646-1f62-41bf-8c50-653497d603d0
+  tls: true
+  flow: ''
+  udp: true
+  delay: 130.0
 - name: VLESS_196.240.125.12_8443
   type: vless
   server: 196.240.125.12
@@ -43,25 +61,7 @@ proxies:
   tls: true
   flow: ''
   udp: true
-  delay: 81.8
-- name: VLESS_82.152.18.32_443
-  type: vless
-  server: 82.152.18.32
-  port: 443
-  uuid: a61ce788-6cfe-4bbe-9f81-155ea8fa8e16
-  tls: true
-  flow: ''
-  udp: true
-  delay: 82.9
-- name: VLESS_node-uk.connectsuite.org_8443
-  type: vless
-  server: node-uk.connectsuite.org
-  port: 8443
-  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
-  tls: true
-  flow: ''
-  udp: true
-  delay: 84.9
+  delay: 130.7
 - name: VLESS_185.125.50.21_2053
   type: vless
   server: 185.125.50.21
@@ -70,106 +70,7 @@ proxies:
   tls: true
   flow: ''
   udp: true
-  delay: 99.3
-- name: VLESS_196.196.149.80_443
-  type: vless
-  server: 196.196.149.80
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  tls: true
-  flow: ''
-  udp: true
-  delay: 101.7
-- name: VLESS_138.124.86.230_48115
-  type: vless
-  server: 138.124.86.230
-  port: 48115
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  tls: true
-  flow: ''
-  udp: true
-  delay: 105.2
-- name: VLESS_94.183.234.245_443
-  type: vless
-  server: 94.183.234.245
-  port: 443
-  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-  tls: true
-  flow: ''
-  udp: true
-  delay: 119.2
-- name: VLESS_196.198.111.166_8443
-  type: vless
-  server: 196.198.111.166
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  tls: true
-  flow: ''
-  udp: true
-  delay: 121.6
-- name: VLESS_136.148.83.71_443
-  type: vless
-  server: 136.148.83.71
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  flow: ''
-  udp: true
-  delay: 129.5
-- name: VLESS_178.172.227.228_14430
-  type: vless
-  server: 178.172.227.228
-  port: 14430
-  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
-  tls: true
-  flow: ''
-  udp: true
-  delay: 129.6
-- name: VLESS_85.208.86.68_443
-  type: vless
-  server: 85.208.86.68
-  port: 443
-  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
-  tls: true
-  flow: ''
-  udp: true
-  delay: 135.7
-- name: VLESS_136.148.83.70_443
-  type: vless
-  server: 136.148.83.70
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  flow: ''
-  udp: true
-  delay: 144.2
-- name: VLESS_pebble.gerqix.online_443
-  type: vless
-  server: pebble.gerqix.online
-  port: 443
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  flow: ''
-  udp: true
-  delay: 146.6
-- name: VLESS_sandstone.gerqix.online_443
-  type: vless
-  server: sandstone.gerqix.online
-  port: 443
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  flow: ''
-  udp: true
-  delay: 150.8
-- name: VLESS_platform128.golnamakcert.top_80
-  type: vless
-  server: platform128.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  tls: true
-  flow: ''
-  udp: true
-  delay: 161.0
+  delay: 140.9
 - name: VLESS_152.69.226.63_25555
   type: vless
   server: 152.69.226.63
@@ -178,88 +79,115 @@ proxies:
   tls: true
   flow: ''
   udp: true
-  delay: 195.1
-- name: VLESS_95.128.71.79_14430
+  delay: 143.1
+- name: VLESS_217.60.57.76_8443
   type: vless
-  server: 95.128.71.79
-  port: 14430
-  uuid: 8cef7621-c6f0-486e-b51d-59c30c5b0b25
-  tls: true
-  flow: ''
-  udp: true
-  delay: 198.9
-- name: VLESS_95.174.68.188_14430
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  tls: true
-  flow: ''
-  udp: true
-  delay: 209.9
-- name: VLESS_139.162.27.96_2096
-  type: vless
-  server: 139.162.27.96
-  port: 2096
-  uuid: 6e59d5c5-7aa3-4c36-a4c4-e3b899525ed2
-  tls: true
-  flow: ''
-  udp: true
-  delay: 224.8
-- name: VLESS_www.gov.se_8080
-  type: vless
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  tls: true
-  flow: ''
-  udp: true
-  delay: 239.4
-- name: VLESS_13.140.56.100_14430
-  type: vless
-  server: 13.140.56.100
-  port: 14430
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  tls: true
-  flow: ''
-  udp: true
-  delay: 242.2
-- name: VLESS_147.93.171.8_8443
-  type: vless
-  server: 147.93.171.8
+  server: 217.60.57.76
   port: 8443
-  uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
   tls: true
   flow: ''
   udp: true
-  delay: 249.3
-- name: VLESS_leviko-ru0640.shopingggg.ir_443
+  delay: 145.6
+- name: VLESS_108.158.198.2_443
   type: vless
-  server: leviko-ru0640.shopingggg.ir
+  server: 108.158.198.2
   port: 443
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
   tls: true
   flow: ''
   udp: true
-  delay: 300.9
-- name: VLESS_xssite.webredirect.org_443
+  delay: 151.6
+- name: VLESS_138.124.86.230_48115
   type: vless
-  server: xssite.webredirect.org
+  server: 138.124.86.230
+  port: 48115
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  tls: true
+  flow: ''
+  udp: true
+  delay: 152.0
+- name: VLESS_178.172.227.124_10443
+  type: vless
+  server: 178.172.227.124
+  port: 10443
+  uuid: 1af36694-b548-4b18-89a0-bc076eab4ed7
+  tls: true
+  flow: ''
+  udp: true
+  delay: 152.8
+- name: VLESS_nl.alpheratzz.org_8443
+  type: vless
+  server: nl.alpheratzz.org
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  tls: true
+  flow: ''
+  udp: true
+  delay: 159.7
+- name: VLESS_196.198.111.166_8443
+  type: vless
+  server: 196.198.111.166
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  tls: true
+  flow: ''
+  udp: true
+  delay: 160.8
+- name: VLESS_node-uk.connectsuite.org_8443
+  type: vless
+  server: node-uk.connectsuite.org
+  port: 8443
+  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
+  tls: true
+  flow: ''
+  udp: true
+  delay: 162.0
+- name: VLESS_196.198.111.173_8443
+  type: vless
+  server: 196.198.111.173
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  tls: true
+  flow: ''
+  udp: true
+  delay: 163.6
+- name: VLESS_201.34.129.176_443
+  type: vless
+  server: 201.34.129.176
   port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
   tls: true
   flow: ''
   udp: true
-  delay: 312.4
-- name: VLESS_cobblestone.merlano.monster_443
+  delay: 169.2
+- name: VLESS_147.45.108.45_443
   type: vless
-  server: cobblestone.merlano.monster
+  server: 147.45.108.45
+  port: 443
+  uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200
+  tls: true
+  flow: ''
+  udp: true
+  delay: 172.6
+- name: VLESS_72.56.238.135_443
+  type: vless
+  server: 72.56.238.135
   port: 443
   uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   tls: true
   flow: ''
   udp: true
-  delay: 334.8
+  delay: 172.8
+- name: VLESS_sandstone.gerqix.online_443
+  type: vless
+  server: sandstone.gerqix.online
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  flow: ''
+  udp: true
+  delay: 182.1
 - name: VLESS_150.95.109.109_2086
   type: vless
   server: 150.95.109.109
@@ -268,4 +196,94 @@ proxies:
   tls: true
   flow: ''
   udp: true
-  delay: 1286.1
+  delay: 184.8
+- name: VLESS_194.156.117.6_443
+  type: vless
+  server: 194.156.117.6
+  port: 443
+  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
+  tls: true
+  flow: ''
+  udp: true
+  delay: 189.0
+- name: VLESS_136.148.83.71_443
+  type: vless
+  server: 136.148.83.71
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  flow: ''
+  udp: true
+  delay: 194.4
+- name: VLESS_196.196.148.85_443
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  flow: ''
+  udp: true
+  delay: 197.2
+- name: VLESS_pebble.gerqix.online_443
+  type: vless
+  server: pebble.gerqix.online
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  flow: ''
+  udp: true
+  delay: 200.0
+- name: VLESS_xssite.webredirect.org_443
+  type: vless
+  server: xssite.webredirect.org
+  port: 443
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  tls: true
+  flow: ''
+  udp: true
+  delay: 207.9
+- name: VLESS_136.148.83.70_443
+  type: vless
+  server: 136.148.83.70
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  flow: ''
+  udp: true
+  delay: 220.1
+- name: VLESS_13.140.56.100_14430
+  type: vless
+  server: 13.140.56.100
+  port: 14430
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  tls: true
+  flow: ''
+  udp: true
+  delay: 235.4
+- name: VLESS_95.174.68.188_14430
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  tls: true
+  flow: ''
+  udp: true
+  delay: 240.3
+- name: VLESS_platform128.golnamakcert.top_80
+  type: vless
+  server: platform128.golnamakcert.top
+  port: 80
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  tls: true
+  flow: ''
+  udp: true
+  delay: 255.2
+- name: VLESS_bookend.filnex.baby_443
+  type: vless
+  server: bookend.filnex.baby
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  flow: ''
+  udp: true
+  delay: 443.2
