@@ -1,44 +1,36 @@
 proxies:
-- name: SS_47.74.9.21_5555
+- name: SS_8.216.9.42_5555
   type: ss
-  server: 47.74.9.21
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-  delay: 110.6
-- name: SS_8.216.15.46_5555
-  type: ss
-  server: 8.216.15.46
+  server: 8.216.9.42
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
   delay: 110.8
-- name: SS_8.216.18.189_5555
+- name: SS_8.216.9.154_5555
   type: ss
-  server: 8.216.18.189
+  server: 8.216.9.154
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 111.1
+- name: SS_8.209.196.11_5555
+  type: ss
+  server: 8.209.196.11
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 111.2
+- name: SS_47.91.2.13_5555
+  type: ss
+  server: 47.91.2.13
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
   delay: 111.6
-- name: SS_47.91.31.150_5555
-  type: ss
-  server: 47.91.31.150
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-  delay: 111.7
-- name: SS_47.74.41.139_5555
-  type: ss
-  server: 47.74.41.139
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-  delay: 111.8
 - name: SS_47.74.49.154_5555
   type: ss
   server: 47.74.49.154
@@ -46,15 +38,39 @@ proxies:
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-  delay: 112.4
-- name: SS_8.216.9.15_5555
+  delay: 112.0
+- name: SS_8.216.17.52_5555
   type: ss
-  server: 8.216.9.15
+  server: 8.216.17.52
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-  delay: 112.6
+  delay: 112.3
+- name: SS_8.216.5.230_5555
+  type: ss
+  server: 8.216.5.230
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 112.3
+- name: SS_47.91.31.150_5555
+  type: ss
+  server: 47.91.31.150
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 112.8
+- name: SS_47.74.41.139_5555
+  type: ss
+  server: 47.74.41.139
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 112.8
 - name: SS_47.74.40.77_5555
   type: ss
   server: 47.74.40.77
@@ -62,71 +78,15 @@ proxies:
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-  delay: 112.9
-- name: SS_108.181.124.226_443
+  delay: 113.1
+- name: SS_8.216.15.55_5555
   type: ss
-  server: 108.181.124.226
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 6daLqV3AjUb3
+  server: 8.216.15.55
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  delay: 132.8
-- name: SS_141.98.101.181_443
-  type: ss
-  server: 141.98.101.181
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-  delay: 135.6
-- name: SS_141.98.101.182_443
-  type: ss
-  server: 141.98.101.182
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-  delay: 135.7
-- name: SS_141.98.101.178_443
-  type: ss
-  server: 141.98.101.178
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-  delay: 136.0
-- name: SS_141.98.101.179_443
-  type: ss
-  server: 141.98.101.179
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-  delay: 136.6
-- name: SS_5.188.181.201_9025
-  type: ss
-  server: 5.188.181.201
-  port: 9025
-  cipher: aes-256-cfb
-  password: XPtzA9sCug3SPR4c
-  udp: true
-  delay: 137.6
-- name: SS_5.188.181.201_9041
-  type: ss
-  server: 5.188.181.201
-  port: 9041
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-  udp: true
-  delay: 138.3
-- name: SS_5.188.181.201_9037
-  type: ss
-  server: 5.188.181.201
-  port: 9037
-  cipher: aes-256-cfb
-  password: TN2YqghxeFDKZfLU
-  udp: true
-  delay: 138.6
+  delay: 113.1
 - name: SS_5.188.181.201_9014
   type: ss
   server: 5.188.181.201
@@ -134,28 +94,68 @@ proxies:
   cipher: aes-256-cfb
   password: KnJGad3FqTvjqbaX
   udp: true
-  delay: 138.7
-- name: SS_5.188.181.201_9042
+  delay: 126.4
+- name: SS_5.188.181.201_9031
   type: ss
   server: 5.188.181.201
-  port: 9042
+  port: 9031
   cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
+  password: BwcAUZk8hUFAkDGN
   udp: true
-  delay: 138.8
-- name: SS_5.188.181.201_9011
+  delay: 126.7
+- name: SS_5.188.181.201_9003
   type: ss
   server: 5.188.181.201
-  port: 9011
+  port: 9003
   cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
+  password: JdmRK9gMEqFgs8nP
   udp: true
-  delay: 139.1
-- name: SS_5.188.181.201_9005
+  delay: 127.4
+- name: SS_5.188.181.201_9029
   type: ss
   server: 5.188.181.201
-  port: 9005
+  port: 9029
   cipher: aes-256-cfb
-  password: ZET59LF6DvCC8KVt
+  password: dU3DSNS8wYPXzEKw
   udp: true
-  delay: 139.4
+  delay: 128.1
+- name: SS_89.125.151.127_443
+  type: ss
+  server: 89.125.151.127
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 2RXtncRmxOCPnNJvr9E2Ko
+  udp: true
+  delay: 128.1
+- name: SS_5.188.181.201_9019
+  type: ss
+  server: 5.188.181.201
+  port: 9019
+  cipher: aes-256-cfb
+  password: GA9KzeEgvfxNrgmM
+  udp: true
+  delay: 128.5
+- name: SS_108.181.124.226_443
+  type: ss
+  server: 108.181.124.226
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
+  udp: true
+  delay: 135.1
+- name: SS_141.98.101.181_443
+  type: ss
+  server: 141.98.101.181
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+  delay: 136.4
+- name: SS_141.98.101.178_443
+  type: ss
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+  delay: 136.4
