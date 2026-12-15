@@ -1,36 +1,12 @@
 proxies:
-- name: SS_202.50.253.63_19999
+- name: SS_8.216.9.190_5555
   type: ss
-  server: 202.50.253.63
-  port: 19999
+  server: 8.216.9.190
+  port: 5555
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: '123456'
   udp: true
-  delay: 140.7
-- name: SS_202.50.253.36_19999
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  delay: 140.9
-- name: SS_202.50.253.81_19999
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  delay: 141.0
-- name: SS_202.50.253.72_19999
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  delay: 141.0
+  delay: 159.2
 - name: SS_84.247.155.196_443
   type: ss
   server: 84.247.155.196
@@ -38,7 +14,31 @@ proxies:
   cipher: aes-256-gcm
   password: 3eOFeNssde7PYYMv
   udp: true
-  delay: 143.6
+  delay: 159.4
+- name: SS_8.211.174.60_5555
+  type: ss
+  server: 8.211.174.60
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 159.4
+- name: SS_8.216.9.15_5555
+  type: ss
+  server: 8.216.9.15
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 159.4
+- name: SS_8.216.3.83_5555
+  type: ss
+  server: 8.216.3.83
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 159.4
 - name: SS_84.247.155.196_80
   type: ss
   server: 84.247.155.196
@@ -46,108 +46,116 @@ proxies:
   cipher: aes-256-gcm
   password: 3eOFeNssde7PYYMv
   udp: true
-  delay: 144.5
-- name: SSR_ssr2.762988.xyz_33336
+  delay: 160.4
+- name: SS_47.74.49.154_5555
   type: ss
-  server: ssr2.762988.xyz
-  port: 33336
-  cipher: chacha20-ietf
-  password: dongtaiwang.com
-  udp: true
-  delay: 161.8
-- name: SS_47.242.116.137_10612
-  type: ss
-  server: 47.242.116.137
-  port: 10612
-  cipher: aes-256-gcm
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  udp: true
-  delay: 177.1
-- name: SS_jpa.123069.xyz_53758
-  type: ss
-  server: jpa.123069.xyz
-  port: 53758
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-  udp: true
-  delay: 189.1
-- name: SS_68.183.227.4_8080
-  type: ss
-  server: 68.183.227.4
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-  delay: 196.3
-- name: SS_149.88.106.74_19999
-  type: ss
-  server: 149.88.106.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  delay: 196.6
-- name: SS_149.88.106.73_19999
-  type: ss
-  server: 149.88.106.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  delay: 196.6
-- name: SS_149.88.107.74_19999
-  type: ss
-  server: 149.88.107.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  delay: 197.1
-- name: SS_149.88.107.47_19999
-  type: ss
-  server: 149.88.107.47
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  delay: 198.6
-- name: SS_102.133.165.160_16233
-  type: ss
-  server: 102.133.165.160
-  port: 16233
-  cipher: chacha20-ietf-poly1305
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
-  udp: true
-  delay: 240.4
-- name: SS_102.37.156.224_443
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-  delay: 243.7
-- name: SS_8.216.1.127_5555
-  type: ss
-  server: 8.216.1.127
+  server: 47.74.49.154
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-  delay: 1160.8
-- name: SS_8.209.253.213_5555
+  delay: 160.5
+- name: SS_8.211.132.94_5555
   type: ss
-  server: 8.209.253.213
+  server: 8.211.132.94
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-  delay: 1161.2
-- name: SS_47.74.0.207_5555
+  delay: 164.3
+- name: SS_8.209.196.11_5555
   type: ss
-  server: 47.74.0.207
+  server: 8.209.196.11
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-  delay: 1163.3
+  delay: 165.0
+- name: SS_8.209.222.150_5555
+  type: ss
+  server: 8.209.222.150
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 165.2
+- name: SS_8.216.10.204_5555
+  type: ss
+  server: 8.216.10.204
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 165.3
+- name: SS_8.211.129.80_5555
+  type: ss
+  server: 8.211.129.80
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 165.6
+- name: SS_8.216.18.167_5555
+  type: ss
+  server: 8.216.18.167
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 165.6
+- name: SS_8.211.130.59_5555
+  type: ss
+  server: 8.211.130.59
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 165.7
+- name: SS_8.216.14.94_5555
+  type: ss
+  server: 8.216.14.94
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 165.9
+- name: SS_8.209.236.164_5555
+  type: ss
+  server: 8.209.236.164
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 166.0
+- name: SS_8.216.18.170_5555
+  type: ss
+  server: 8.216.18.170
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 166.0
+- name: SS_47.74.40.77_5555
+  type: ss
+  server: 47.74.40.77
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 168.5
+- name: SS_47.91.31.150_5555
+  type: ss
+  server: 47.91.31.150
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 168.7
+- name: SS_47.74.41.139_5555
+  type: ss
+  server: 47.74.41.139
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  delay: 170.2
