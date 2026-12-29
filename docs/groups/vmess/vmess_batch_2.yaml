@@ -1,61 +1,5 @@
 proxies:
-- name: 🇩🇪[openproxylist.com] vmess-DE
-  type: vmess
-  server: 151.242.31.177
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  delay: 102.1
-- name: 🏳[openproxylist.com] vmess-
-  type: vmess
-  server: 64.204.147.251
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  delay: 103.1
-- name: 🇮🇹[openproxylist.com] vmess-IT
-  type: vmess
-  server: 202.50.253.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-  delay: 109.5
-- name: 🇮🇱IL_105
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  delay: 220.3
-- name: 🇮🇱IL_104
+- name: 🇮🇱IL_103
   type: vmess
   server: 149.88.23.202
   port: 18000
@@ -68,18 +12,32 @@ proxies:
     path: /
     headers:
       Host: ''
-  delay: 222.2
-- name: 🇭🇰[openproxylist.com] vmess-HK
+  delay: 209.6
+- name: 🇰🇿[openproxylist.com] vmess-KZ
   type: vmess
-  server: 38.55.96.246
-  port: 2082
-  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  server: 89.44.193.52
+  port: 443
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /7788/secret
+    headers:
+      Host: ''
+  delay: 243.4
+- name: 🇺🇸[openproxylist.com] vmess-US
+  type: vmess
+  server: 69.63.214.118
+  port: 8880
+  uuid: ec2070f7-407a-4b6a-9241-6805539ef817
   alterId: 0
   cipher: auto
   tls: false
   network: ws
   ws-opts:
-    path: /vmess
+    path: /ec2070f7-407a-4b6a-9241-6805539ef817-vm
     headers:
-      Host: ''
-  delay: 1640.7
+      Host: www.bing.com
+  delay: 757.1
