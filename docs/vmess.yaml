@@ -1,7 +1,7 @@
 proxies:
-- name: 🇺🇸 US_266
+- name: 🏁ZZ_379
   type: vmess
-  server: 84.17.41.2
+  server: 134.195.196.211
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -12,22 +12,8 @@ proxies:
     path: /
     headers:
       Host: ''
-  delay: 8.8
-- name: 🏁 ZZ_332
-  type: vmess
-  server: 169.197.142.22
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: raw
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  delay: 32.5
-- name: 🇺🇸US_313
+  delay: 13.3
+- name: 🇺🇸US_354
   type: vmess
   server: 204.12.225.226
   port: 443
@@ -40,22 +26,36 @@ proxies:
     path: /linkvws
     headers:
       Host: avgobeat.org
-  delay: 56.4
-- name: 🇺🇸US_315
+  delay: 13.7
+- name: 🇨🇦[openproxylist.com] vmess-CA
   type: vmess
-  server: 67.220.85.46
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  tls: false
+  tls: true
   network: tcp
   ws-opts:
     path: /
     headers:
       Host: ''
-  delay: 63.5
-- name: 🇺🇸US_317
+  delay: 15.7
+- name: 🏳[openproxylist.com] vmess-
+  type: vmess
+  server: 172.111.38.11
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 19.2
+- name: 🇺🇸US_353
   type: vmess
   server: 67.220.95.3
   port: 18000
@@ -68,8 +68,50 @@ proxies:
     path: /
     headers:
       Host: ''
-  delay: 74.7
-- name: 🇺🇸US_314
+  delay: 21.4
+- name: 🇺🇸US_356
+  type: vmess
+  server: 67.220.85.46
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 21.7
+- name: 🇺🇸[openproxylist.com] vmess-US
+  type: vmess
+  server: 173.232.182.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 24.3
+- name: 🇺🇸[openproxylist.com] vmess-US
+  type: vmess
+  server: 68.67.199.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 31.5
+- name: 🇺🇸US_355
   type: vmess
   server: 38.110.1.246
   port: 18000
@@ -82,10 +124,24 @@ proxies:
     path: /
     headers:
       Host: ''
-  delay: 81.5
+  delay: 32.9
+- name: 🏁 ZZ_378
+  type: vmess
+  server: 169.197.142.22
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: raw
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 48.6
 - name: 🇺🇸[openproxylist.com] vmess-US
   type: vmess
-  server: 173.232.186.35
+  server: 45.43.192.62
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -96,122 +152,24 @@ proxies:
     path: /
     headers:
       Host: ''
-  delay: 82.2
-- name: 🇩🇪[openproxylist.com] vmess-DE
+  delay: 69.7
+- name: 🇺🇸 US_305
   type: vmess
-  server: 193.108.117.61
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 84.17.41.2
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
-  tls: true
-  network: tcp
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-  delay: 143.7
-- name: 🇩🇪[openproxylist.com] vmess-DE
-  type: vmess
-  server: 64.204.147.98
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
+  tls: false
   network: tcp
   ws-opts:
     path: /
     headers:
       Host: ''
-  delay: 151.5
-- name: 🇩🇪[openproxylist.com] vmess-DE
-  type: vmess
-  server: 151.242.31.177
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  delay: 151.6
-- name: 🇩🇪[openproxylist.com] vmess-DE
-  type: vmess
-  server: 64.204.147.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-  delay: 151.7
-- name: 🇩🇪[openproxylist.com] vmess-DE
-  type: vmess
-  server: 64.204.147.233
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  delay: 152.1
-- name: 🇩🇪[openproxylist.com] vmess-DE
-  type: vmess
-  server: 64.204.147.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  delay: 152.1
-- name: 🇩🇪[openproxylist.com] vmess-DE
-  type: vmess
-  server: 151.242.31.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  delay: 153.6
+  delay: 73.7
 - name: 🇫🇷[openproxylist.com] vmess-FR
   type: vmess
-  server: 46.105.222.157
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-  delay: 158.6
-- name: 🇩🇪[openproxylist.com] vmess-DE
-  type: vmess
-  server: 82.153.62.171
+  server: 178.92.58.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -222,10 +180,94 @@ proxies:
     path: /
     headers:
       Host: ''
-  delay: 165.8
-- name: 🇨🇭[openproxylist.com] vmess-CH
+  delay: 95.8
+- name: 🇧🇪[openproxylist.com] vmess-BE
   type: vmess
-  server: 178.83.209.69
+  server: 82.152.192.177
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 97.6
+- name: 🇩🇪[openproxylist.com] vmess-DE
+  type: vmess
+  server: 151.242.31.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 100.9
+- name: 🏳[openproxylist.com] vmess-
+  type: vmess
+  server: 188.221.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 102.8
+- name: 🇧🇪[openproxylist.com] vmess-BE
+  type: vmess
+  server: 82.152.192.217
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 104.6
+- name: 🇩🇪[openproxylist.com] vmess-DE
+  type: vmess
+  server: 64.204.147.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 105.7
+- name: 🇪🇪[openproxylist.com] vmess-EE
+  type: vmess
+  server: 158.173.197.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 106.2
+- name: 🇪🇬[openproxylist.com] vmess-EG
+  type: vmess
+  server: 87.83.235.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -236,63 +278,77 @@ proxies:
     path: /
     headers:
       Host: ''
-  delay: 168.4
-- name: 🇺🇸US_316
+  delay: 106.2
+- name: 新西兰 V2CROSS.COM
   type: vmess
-  server: 47.250.135.244
-  port: 10000
-  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
+  server: 202.50.253.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  tls: false
+  tls: true
+  network: tcp
+  ws-opts:
+    path: ''
+    headers:
+      Host: ''
+  delay: 113.3
+- name: 🇮🇹[openproxylist.com] vmess-IT
+  type: vmess
+  server: 185.164.175.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
   network: tcp
   ws-opts:
     path: /
     headers:
       Host: ''
-  delay: 182.8
-- name: 🇭🇰[openproxylist.com] vmess-HK
+  delay: 113.8
+- name: 🏳[openproxylist.com] vmess-
   type: vmess
-  server: 47.86.198.75
-  port: 80
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  server: 82.47.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    path: /spn.html
-    headers:
-      Host: realname.chinatelecomhk.com
-  delay: 185.9
-- name: 🇮🇱IL_104
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
+  tls: true
   network: tcp
   ws-opts:
     path: /
     headers:
       Host: ''
-  delay: 197.9
-- name: 🇮🇱IL_103
+  delay: 118.6
+- name: 🇭🇷[openproxylist.com] vmess-HR
   type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 82.47.142.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  tls: false
+  tls: true
   network: tcp
   ws-opts:
     path: /
     headers:
       Host: ''
-  delay: 209.6
+  delay: 123.5
+- name: 🇸🇪[openproxylist.com] vmess-SE
+  type: vmess
+  server: 45.159.13.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 126.6
 - name: 🇰🇿[openproxylist.com] vmess-KZ
   type: vmess
   server: 89.44.193.52
@@ -306,18 +362,130 @@ proxies:
     path: /7788/secret
     headers:
       Host: ''
-  delay: 243.4
-- name: 🇺🇸[openproxylist.com] vmess-US
+  delay: 179.0
+- name: 🇭🇰[openproxylist.com] vmess-HK
   type: vmess
-  server: 69.63.214.118
-  port: 8880
-  uuid: ec2070f7-407a-4b6a-9241-6805539ef817
+  server: 47.86.198.75
+  port: 80
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
   alterId: 0
   cipher: auto
   tls: false
   network: ws
   ws-opts:
-    path: /ec2070f7-407a-4b6a-9241-6805539ef817-vm
+    path: /spn.html
     headers:
-      Host: www.bing.com
-  delay: 757.1
+      Host: realname.chinatelecomhk.com
+  delay: 185.5
+- name: 🇵🇹[openproxylist.com] vmess-PT
+  type: vmess
+  server: 185.222.203.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 188.1
+- name: 🇮🇳[openproxylist.com] vmess-IN
+  type: vmess
+  server: 155.117.141.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 195.5
+- name: 🇰🇭[openproxylist.com] vmess-KH
+  type: vmess
+  server: 164.37.216.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 196.2
+- name: 🇺🇸[openproxylist.com] vmess-US
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 196.5
+- name: 🇮🇱IL_109
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 204.0
+- name: 🇮🇱IL_110
+  type: vmess
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 204.0
+- name: 🇸🇬[openproxylist.com] vmess-SG
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 204.2
+- name: 🇺🇸US_357
+  type: vmess
+  server: 47.250.135.244
+  port: 10000
+  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  delay: 209.5
